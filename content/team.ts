@@ -24,9 +24,9 @@ export const founders: Founder[] = [
     role: "Full Stack Engineer",
     accent: "teal",
     bio: [
-      "Pathana builds the product side of the brief — front end to back end, modern stacks, and the quiet engineering that keeps a site fast, solid, and easy to grow.",
-      "She and Sam share the same tomboy energy: practical, curious, and allergic to fluff. Together they ship websites that look intentional and run clean.",
+      "Pathana Chonmany is the engineering half of VEYR. A full stack engineer and digital designer who’s been building for the web since age 10, she bridges design and technology — shipping polished, accessible experiences from front end to back end.",
+      "Her work spans federal and nonprofit platforms, award-winning CMS builds, and modern stacks like React, TypeScript, and Node. Off the clock she’s gaming, outdoors, at the gym, or chasing the next adrenaline hit — same tomboy energy as Sam, allergic to fluff.",
     ],
-    traits: ["Full-stack builds", "Performance-minded", "Flexible stacks"],
+    traits: ["Full-stack builds", "Design + code", "Performance-minded"],
   },
 ];
