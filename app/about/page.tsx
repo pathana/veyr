@@ -22,9 +22,9 @@ export default function AboutPage() {
             A two-person team. Design and engineering in lockstep.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
-            VEYR is Sam and Pathana — tomboy energy, sharp taste, and zero fluff.
-            We build websites tailored to each client’s needs, on whatever stack
-            makes the project better.
+            VEYR is Sam and Pathana — classmates since college, tomboy energy,
+            sharp taste, and zero fluff. We build websites tailored to each
+            client’s needs, on whatever stack makes the project better.
           </p>
         </Reveal>
       </section>

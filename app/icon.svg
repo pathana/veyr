@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Hero top-left magenta glow ≈ color-mix(#ff2d6a 22%, #090909) -->
+  <rect width="32" height="32" fill="#3f111e"/>
+  <!-- HUD corner brackets -->
+  <path stroke="#d4ff00" stroke-width="2.25" stroke-linecap="square" d="M2.5 10V2.5H10M22 2.5h7.5V10M29.5 22v7.5H22M10 29.5H2.5V22"/>
+  <!-- V lettermark -->
+  <path fill="#f4f4f0" d="M7.2 7.5h4.1L16 18.2 20.7 7.5h4.1L17.4 24.2h-2.8L7.2 7.5Z"/>
+  <!-- lime accent bar -->
+  <rect x="12" y="26.2" width="8" height="1.75" fill="#d4ff00"/>
+</svg>
